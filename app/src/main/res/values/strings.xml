@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">PrimeiroApp</string>
+
+        <string name="nome_data">HUGO SOUZA GARCIA\n06/08/2026</string>
+
+        <string name="botao1">Clique aqui 1</string>
+        <string name="botao2">Clique aqui 2</string>
+        <string name="botao3">Clique aqui 3</string>
+        <string name="botao4">Clique aqui 4</string>
+        <string name="botao5">Clique aqui 5</string>
+
+</resources>
